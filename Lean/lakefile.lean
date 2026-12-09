@@ -156,7 +156,7 @@ lean_lib «SourceLaw» where
     `SourceLaw.MatrixLimits, `SourceLaw.DynamicalResponse,
     `SourceLaw.GoldenFamily, `SourceLaw.ContinuumConnection,
     `SourceLaw.RepairConvergence, `SourceLaw.OpenWindow,
-    `SourceLaw.VacuumIdentity]
+    `SourceLaw.VacuumIdentity, `SourceLaw.ColourRealification]
 
 lean_exe «oph» where
   root := `Main
